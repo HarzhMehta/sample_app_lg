@@ -1,5 +1,7 @@
 *Developed for the Liquid Galaxy Open Source ecosystem by Harsh Mehta.*
+---
 Hey! Thanks for being here ^_^ Please feel free to suggest improvemnts- there's a lot  we can do to make this better. 
+---
 (Note- As of 6th feb 2026, im also planning to create a seperate project to create a better knowledge base for liquid galaxy and using it for a independent chatbot assistant outside of this flutter toolkit. Open for collaboration!)
 
 # Liquid Galaxy Agentic System - Base
