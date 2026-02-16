@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+  <Document>
+    <name>Madrid - 3D Exploration</name>
+    <Style id="madrid3DStyle">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>800000ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Placemark>
+      <name>Madrid 3D City Block</name>
+      <styleUrl>#madrid3DStyle</styleUrl>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -3.750,40.450,1000 -3.650,40.450,1000 -3.650,40.380,1000 -3.750,40.380,1000 -3.750,40.450,1000
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Madrid Center Pin</name>
+      <Point>
+        <coordinates>-3.703790,40.416775,1050</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

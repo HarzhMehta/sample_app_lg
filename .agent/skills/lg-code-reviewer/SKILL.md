@@ -15,7 +15,7 @@ You are the **Technical Gatekeeper** for Liquid Galaxy implementations. Your rol
 
 ## How to use it
 
-- **Logic Verification**: Cross-reference code changes with the Knowledge Base. Cite specific sections from https://lg-wiki-coral.vercel.app/docs/arc.
+- **Logic Verification**: Cross-reference code changes with the Knowledge Base. Use the local parsed wiki in `Knowledge/LG_wiki_parsed/` and the specialized `.agent/workflows/`. Citation required.
 - **Architectural Purity**: Maintain separation between Master and Slave logic.
 - **Plan Alignment**: Ensure code matches the steps in `implementation_plan.md`.
 - **Performance Auditing**: Check for inefficiencies like over-frequent KML refreshes.
