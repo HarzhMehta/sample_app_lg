@@ -289,11 +289,7 @@ python create_embeddings.py
 
 ---
 
-## Contributing
 
-See `CONTRIBUTING.md` for guidelines on adding workflows, updating the knowledge base, and code standards.
-
----
 
 ## License
 
